@@ -1,0 +1,2 @@
+## Solo or Group
+This is a **solo project**. To ensure consistent progress, I will follow a milestone-based approach: first refining calibration accuracy, then developing the backend for data storage, and finally running pilot and main studies. Working alone allows me to apply my combined skills in frontend development, experimental design, and data analysis without dependency on a group. By breaking the work into clear phases and documenting each stage, I can maintain steady progress toward both the semester goals and the stretch goals.  
